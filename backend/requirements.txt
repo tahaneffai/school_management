@@ -1,0 +1,11 @@
+django>=5.1,<6.0
+djangorestframework>=3.15,<4.0
+djangorestframework-simplejwt>=5.3,<6.0
+django-cors-headers>=4.4,<5.0
+psycopg2-binary>=2.9,<3.0
+python-decouple>=3.8,<4.0
+Pillow>=11.1
+openpyxl==3.1.2
+reportlab==4.1.0
+arabic-reshaper==3.0.0
+python-bidi==0.4.2

@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .input-base {
+    @apply rounded-lg border border-gray-300 px-3 py-2 text-sm
+      focus:outline-none focus:ring-2 focus:ring-[#1B8F5A] focus:border-transparent;
+  }
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
